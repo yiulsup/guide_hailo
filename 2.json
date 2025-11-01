@@ -1,0 +1,19 @@
+{
+  "iou_threshold": 0.45,
+  "detection_threshold": 0.3,
+  "output_activation": "none",
+  "label_offset": 0,
+  "num_classes": 1,
+  "max_boxes": 200,
+  "labels": ["dog", "kevin"],
+  "anchors": [
+    [116, 90, 156, 198, 373, 326],
+    [30, 61, 62, 45, 59, 119],
+    [10, 13, 16, 30, 33, 23]
+  ],
+  "output_layer": [
+    "yolov5s/conv54",
+    "yolov5s/conv47",
+    "yolov5s/conv60"
+  ]
+}
